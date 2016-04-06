@@ -22,3 +22,4 @@ scratch = scratchapi.ScratchUserSession('Username', 'MyPassword')
 ```
 
 ---
+All subcommands of ScratchUserSession can be viewed at
