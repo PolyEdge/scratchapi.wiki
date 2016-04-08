@@ -46,6 +46,20 @@ Provides an interface for scratch's "cloud variables" via HTTP polling (see `Clo
 **Arguments**:
 * **projId** [required] - The project ID of the project to read the variables from.
 
-**Fails**: When the variable name can't be found
+**Fails**: When the server returns a malformed JSON object.
+
+---
+#### `ScratchUserSession.messages`
+Allows reading of messages and message counts.
+
+###### `ScratchUserSession.messages.get_message_count` - Gets the message count of a user.
+**Arguments**:
+* **user** [optional, defaults to current user] - The user.
+
+**Fails**: When the server returns a malformed JSON object.  
+
+###### `ScratchUserSession.messages.get_message_html` - Gets the HTML of the user's messages page.
+**Arguments**: None  
+**Fails**: Should not fail.
 
 ---
