@@ -47,3 +47,4 @@ Provides an interface for scratch's "cloud variables" via HTTP polling (see `Clo
 * **projId** [required] - The project ID of the project to read the variables from.
 
 **Fails**: When the variable name can't be found
+---
