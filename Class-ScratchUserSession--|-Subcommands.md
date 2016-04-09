@@ -5,14 +5,14 @@ Provides a read/write JSON interface with the user's "backpack", a feature of th
   
 
 ###### `ScratchUserSession.backpack.get` - Get the JSON content the user's backpack.
-**Arguments**:
-* **payload** [required] - a JSON object to be uploaded.  
-
+**Arguments**: None  
 **Fails**: When the server returns a malformed JSON object.  
 
 
 ###### `ScratchUserSession.backpack.set` - Write to the user's backpack
-**Arguments**: None  
+**Arguments**:
+* **payload** [required] - a JSON object to be uploaded. 
+ 
 **Fails**: When the server returns a malformed JSON object.  
 
 ---
