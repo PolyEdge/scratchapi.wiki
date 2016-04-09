@@ -1,3 +1,3 @@
-Welcome to the ScratchAPI wiki!
+Welcome to the scratchapi wiki!
 
-ScratchAPI is a python module that interacts with the [Scratch](https://scratch.mit.edu/) website.
+scratchapi is a python module that interacts with the [Scratch](https://scratch.mit.edu/) website.
