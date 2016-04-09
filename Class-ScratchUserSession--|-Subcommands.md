@@ -72,3 +72,41 @@ Functionality for project related API requests.
 * **comment** [required] - The content of the comment.
 
 **Fails**: Should not fail.
+
+###### `ScratchUserSession.projects.get` - Returns JSON content of a project.
+**Arguments**:
+* **projectId** [required] - The project ID which to get.
+
+**Fails**: Fails if project does not exist.
+
+###### `ScratchUserSession.projects.get_meta` - Returns information about a project.
+**Arguments**:
+* **projid** [required] - The project ID which to get.
+
+**Fails**: Fails if project does not exist.
+
+###### `ScratchUserSession.projects.set` - Sets project data.
+**Arguments**:
+* **projectId** [required] - The project ID which to set.
+* **payload** [required] - The JSON content of the new project.
+
+**Fails**: Should not fail.
+
+---
+#### `ScratchUserSession.studios`
+Functionality for studio related API requests.
+
+###### `ScratchUserSession.studios.comment` - Comment on a studio.
+**Arguments**:
+* **studioid** [required] - The studio ID which to comment on.
+* **comment** [required] - The content of the comment.
+
+**Fails**: Should not fail.
+
+###### `ScratchUserSession.studios.get_meta` - Returns information about a studio.
+**Arguments**:
+* **studioid** [required] - The studio ID which to get.
+
+**Fails**: Fails if studio does not exist.
+
+---
