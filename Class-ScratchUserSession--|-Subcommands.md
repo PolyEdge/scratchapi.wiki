@@ -63,3 +63,12 @@ Allows reading of messages and message counts.
 **Fails**: Should not fail.
 
 ---
+#### `ScratchUserSession.projects`
+Functionality for project related API requests.
+
+###### `ScratchUserSession.projects.comment` - Comment on a project.
+**Arguments**:
+* **projid** [required] - The project ID which to comment on.
+* **comment** [required] - The content of the comment.
+
+**Fails**: Should not fail.
