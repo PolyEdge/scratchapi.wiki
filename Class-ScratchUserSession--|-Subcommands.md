@@ -110,3 +110,25 @@ Functionality for studio related API requests.
 **Fails**: Fails if studio does not exist.
 
 ---
+#### `ScratchUserSession.userpage`
+APIs for userpage customization, for the logged in user.
+Functionality for studio related API requests.
+
+###### `ScratchUserSession.userpage.set_bio` - Set's the user's biography.
+**Arguments**:
+* **payload** [required] - Your new bio.
+
+**Fails**: Should Not Fail
+
+###### `ScratchUserSession.userpage.set_status` - Set's the user's status.
+**Arguments**:
+* **payload** [required] - Your new status.
+
+**Fails**: Should Not Fail
+
+###### `ScratchUserSession.userpage.toggle_comments` - Toggles comments on or off.
+_Note: Toggling only is available because of the absence of an API to detect if comments are turned on or not._  
+**Arguments**: None  
+**Fails**: Should Not Fail  
+
+---
